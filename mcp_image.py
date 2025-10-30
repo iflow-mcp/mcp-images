@@ -447,5 +447,8 @@ async def fetch_images(image_sources: List[str], ctx: Context) -> List[Image | N
         ctx.error(f"Failed to process images: {str(e)}")
         return [None] * len(image_sources)
 
-if __name__ == "__main__":
+def main():
     mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main()

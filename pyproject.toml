@@ -1,5 +1,5 @@
 [project]
-name = "mcp-image"
+name = "iflow-mcp_mcp-images"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -9,3 +9,13 @@ dependencies = [
     "mcp[cli]>=1.2.1",
     "pillow>=11.1.0",
 ]
+
+[project.scripts]
+mcp-images = "mcp_image:main"
+
+[tool.hatch.build.targets.wheel]
+include = ["mcp_image.py"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
